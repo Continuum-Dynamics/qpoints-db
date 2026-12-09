@@ -4,7 +4,7 @@
     "title": "Apple Digital Gift Card",
     "brand": "Apple",
     "marketplaceUrl": "https://marketplace.qantas.com/au/p/apple-digital-gift-card-au100126615/AU100126615",
-    "pointsPerDollar": 10,
+    "pointsPerDollar": 3,
     "isMultiStore": false,
     "category": "Electronics & Tech",
     "denominationRange": "$20 – $1,500",
@@ -139,47 +139,10 @@
     ]
   },
   {
-    "id": "card-AU100126626",
-    "title": "Uber Digital Gift Card",
-    "brand": "Uber",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/uber-digital-gift-card-au100126626/AU100126626",
-    "pointsPerDollar": 3,
-    "isMultiStore": true,
-    "category": "Travel & Stays",
-    "denominationRange": "$25 – $500",
-    "redemptionType": "Online Only",
-    "cardColor": "#000000",
-    "textColor": "#ffffff",
-    "description": "Use across rides with Uber and food orders with Uber Eats. Balance does not expire.",
-    "tips": "Enter code under Account > Wallet > Add Voucher or Gift Card in the Uber or Uber Eats app.",
-    "supportedRetailers": [
-      {
-        "id": "ret-uber",
-        "name": "Uber",
-        "domains": [
-          "uber.com",
-          "www.uber.com"
-        ],
-        "category": "Travel & Stays",
-        "primaryUrl": "https://www.uber.com"
-      },
-      {
-        "id": "ret-ubereats-direct",
-        "name": "Uber Eats",
-        "domains": [
-          "ubereats.com",
-          "www.ubereats.com"
-        ],
-        "category": "Dining & Liquor",
-        "primaryUrl": "https://www.ubereats.com"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100264232",
-    "title": "Woolworths Group Physical Woolworths Supermarket Gift Card",
-    "brand": "Woolworths Group Physical Woolworths Supermarket",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/woolworths-group-physical-woolworths-supermarket-gift-card-au100264232/AU100264232",
+    "id": "card-AU100607731",
+    "title": "Woolworths Group Digital Everyday WISH eGift Card",
+    "brand": "Woolworths Group Digital Everyday WISH eGift Card",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/woolworths-group-digital-everyday-wish-egift-card-au100607731/AU100607731",
     "pointsPerDollar": 1,
     "isMultiStore": true,
     "category": "Groceries & Everyday",
@@ -234,6 +197,43 @@
         "category": "Dining & Liquor",
         "primaryUrl": "https://www.danmurphys.com.au",
         "redemptionNotes": "Enter gift card at online checkout."
+      }
+    ]
+  },
+  {
+    "id": "card-AU100126626",
+    "title": "Uber Digital Gift Card",
+    "brand": "Uber",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/uber-digital-gift-card-au100126626/AU100126626",
+    "pointsPerDollar": 4,
+    "isMultiStore": true,
+    "category": "Travel & Stays",
+    "denominationRange": "$25 – $500",
+    "redemptionType": "Online Only",
+    "cardColor": "#000000",
+    "textColor": "#ffffff",
+    "description": "Use across rides with Uber and food orders with Uber Eats. Balance does not expire.",
+    "tips": "Enter code under Account > Wallet > Add Voucher or Gift Card in the Uber or Uber Eats app.",
+    "supportedRetailers": [
+      {
+        "id": "ret-uber",
+        "name": "Uber",
+        "domains": [
+          "uber.com",
+          "www.uber.com"
+        ],
+        "category": "Travel & Stays",
+        "primaryUrl": "https://www.uber.com"
+      },
+      {
+        "id": "ret-ubereats-direct",
+        "name": "Uber Eats",
+        "domains": [
+          "ubereats.com",
+          "www.ubereats.com"
+        ],
+        "category": "Dining & Liquor",
+        "primaryUrl": "https://www.ubereats.com"
       }
     ]
   },
@@ -324,7 +324,7 @@
     "title": "Uber Eats Digital Gift Card",
     "brand": "Uber Eats",
     "marketplaceUrl": "https://marketplace.qantas.com/au/p/uber-eats-digital-gift-card-au100126628/AU100126628",
-    "pointsPerDollar": 2,
+    "pointsPerDollar": 4,
     "isMultiStore": true,
     "category": "Travel & Stays",
     "denominationRange": "$25 – $500",
@@ -438,33 +438,6 @@
     ]
   },
   {
-    "id": "card-AU100075767",
-    "title": "The Card Network Active Gift Card - Digital",
-    "brand": "The Card Network Active - Digital",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-active-gift-card-digital-au100075767/AU100075767",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkactive.com.au",
-        "name": "The Card Network Active - Digital",
-        "domains": [
-          "thecardnetworkactive.com.au",
-          "thecardnetworkactive.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkactive.com.au"
-      }
-    ]
-  },
-  {
     "id": "card-AU100435636",
     "title": "Dan Murphy's Digital eGift Card",
     "brand": "Dan Murphy's Digital eGift Card",
@@ -488,6 +461,33 @@
         ],
         "category": "Unknown",
         "primaryUrl": "https://www.danmurphys.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100075767",
+    "title": "The Card Network Active Gift Card - Digital",
+    "brand": "The Card Network Active - Digital",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-active-gift-card-digital-au100075767/AU100075767",
+    "pointsPerDollar": 2,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-thecardnetworkactive.com.au",
+        "name": "The Card Network Active - Digital",
+        "domains": [
+          "thecardnetworkactive.com.au",
+          "thecardnetworkactive.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.thecardnetworkactive.com.au"
       }
     ]
   },
@@ -546,32 +546,6 @@
     ]
   },
   {
-    "id": "card-AU100128974",
-    "title": "BCF Digital Gift Card",
-    "brand": "BCF",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/bcf-digital-gift-card-au100128974/AU100128974",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-bcf.com.au",
-        "name": "BCF",
-        "domains": [
-          "bcf.com.au"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.bcf.com.au"
-      }
-    ]
-  },
-  {
     "id": "card-AU100128977",
     "title": "Rebel Sport Digital Gift Card",
     "brand": "Rebel Sport",
@@ -595,6 +569,87 @@
         ],
         "category": "Sports & Outdoors",
         "primaryUrl": "https://www.rebelsport.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100435635",
+    "title": "Big W Digital eGift Card",
+    "brand": "Big W Digital eGift Card",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/big-w-digital-egift-card-au100435635/AU100435635",
+    "pointsPerDollar": 1,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-bigw.com.au",
+        "name": "Big W Digital eGift Card",
+        "domains": [
+          "bigw.com.au",
+          "bigw.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.bigw.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100126224",
+    "title": "THE ICONIC Digital Gift Card",
+    "brand": "THE ICONIC",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-iconic-digital-gift-card-au100126224/AU100126224",
+    "pointsPerDollar": 3,
+    "isMultiStore": false,
+    "category": "Fashion & Apparel",
+    "denominationRange": "$25 – $500",
+    "redemptionType": "Online Only",
+    "cardColor": "#09090b",
+    "textColor": "#ffffff",
+    "description": "Leading Australian online fashion, sports, designer apparel, footwear, and beauty destination.",
+    "tips": "Add under \"Add Gift Card / Promo Code\" during step 2 of THE ICONIC checkout.",
+    "supportedRetailers": [
+      {
+        "id": "ret-the-iconic",
+        "name": "THE ICONIC",
+        "domains": [
+          "theiconic.com.au",
+          "www.theiconic.com.au"
+        ],
+        "category": "Fashion & Apparel",
+        "primaryUrl": "https://www.theiconic.com.au",
+        "redemptionNotes": "Stackable with site-wide sales and coupon codes."
+      }
+    ]
+  },
+  {
+    "id": "card-AU100128974",
+    "title": "BCF Digital Gift Card",
+    "brand": "BCF",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/bcf-digital-gift-card-au100128974/AU100128974",
+    "pointsPerDollar": 3,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-bcf.com.au",
+        "name": "BCF",
+        "domains": [
+          "bcf.com.au"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.bcf.com.au"
       }
     ]
   },
@@ -653,39 +708,11 @@
     ]
   },
   {
-    "id": "card-AU100126224",
-    "title": "THE ICONIC Digital Gift Card",
-    "brand": "THE ICONIC",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-iconic-digital-gift-card-au100126224/AU100126224",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Fashion & Apparel",
-    "denominationRange": "$25 – $500",
-    "redemptionType": "Online Only",
-    "cardColor": "#09090b",
-    "textColor": "#ffffff",
-    "description": "Leading Australian online fashion, sports, designer apparel, footwear, and beauty destination.",
-    "tips": "Add under \"Add Gift Card / Promo Code\" during step 2 of THE ICONIC checkout.",
-    "supportedRetailers": [
-      {
-        "id": "ret-the-iconic",
-        "name": "THE ICONIC",
-        "domains": [
-          "theiconic.com.au",
-          "www.theiconic.com.au"
-        ],
-        "category": "Fashion & Apparel",
-        "primaryUrl": "https://www.theiconic.com.au",
-        "redemptionNotes": "Stackable with site-wide sales and coupon codes."
-      }
-    ]
-  },
-  {
     "id": "card-AU100390179",
     "title": "Amazon.com.au Digital Gift Card",
     "brand": "Amazon.com.au",
     "marketplaceUrl": "https://marketplace.qantas.com/au/p/amazoncom-au-digital-gift-card-au100390179/AU100390179",
-    "pointsPerDollar": 1,
+    "pointsPerDollar": 3,
     "isMultiStore": false,
     "category": "Unknown",
     "denominationRange": "",
@@ -703,114 +730,6 @@
         ],
         "category": "Unknown",
         "primaryUrl": "https://www.amazon.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100435635",
-    "title": "Big W Digital eGift Card",
-    "brand": "Big W Digital eGift Card",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/big-w-digital-egift-card-au100435635/AU100435635",
-    "pointsPerDollar": 1,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-bigw.com.au",
-        "name": "Big W Digital eGift Card",
-        "domains": [
-          "bigw.com.au",
-          "bigw.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.bigw.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100390403",
-    "title": "Kogan Digital Gift Card",
-    "brand": "Kogan",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/kogan-digital-gift-card-au100390403/AU100390403",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-kogan.com.au",
-        "name": "Kogan",
-        "domains": [
-          "kogan.com.au",
-          "kogan.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.kogan.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100075780",
-    "title": "The Card Network Restaurant Gift Card - Digital",
-    "brand": "The Card Network Restaurant - Digital",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-restaurant-gift-card-digital-au100075780/AU100075780",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkrestaurant.com.au",
-        "name": "The Card Network Restaurant - Digital",
-        "domains": [
-          "thecardnetworkrestaurant.com.au",
-          "thecardnetworkrestaurant.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkrestaurant.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100435637",
-    "title": "BWS Digital eGift Card",
-    "brand": "BWS Digital eGift Card",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/bws-digital-egift-card-au100435637/AU100435637",
-    "pointsPerDollar": 1,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-bws.com.au",
-        "name": "BWS Digital eGift Card",
-        "domains": [
-          "bws.com.au",
-          "bws.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.bws.com.au"
       }
     ]
   },
@@ -842,10 +761,37 @@
     ]
   },
   {
-    "id": "card-AU100345617",
-    "title": "Sony Playstation Digital Gift Card",
-    "brand": "Sony Playstation",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/sony-playstation-digital-gift-card-au100345617/AU100345617",
+    "id": "card-AU100075780",
+    "title": "The Card Network Restaurant Gift Card - Digital",
+    "brand": "The Card Network Restaurant - Digital",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-restaurant-gift-card-digital-au100075780/AU100075780",
+    "pointsPerDollar": 2,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-thecardnetworkrestaurant.com.au",
+        "name": "The Card Network Restaurant - Digital",
+        "domains": [
+          "thecardnetworkrestaurant.com.au",
+          "thecardnetworkrestaurant.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.thecardnetworkrestaurant.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100390403",
+    "title": "Kogan Digital Gift Card",
+    "brand": "Kogan",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/kogan-digital-gift-card-au100390403/AU100390403",
     "pointsPerDollar": 3,
     "isMultiStore": false,
     "category": "Unknown",
@@ -857,13 +803,14 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-playstation.com",
-        "name": "Sony Playstation",
+        "id": "ret-kogan.com.au",
+        "name": "Kogan",
         "domains": [
-          "playstation.com"
+          "kogan.com.au",
+          "kogan.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.playstation.com"
+        "primaryUrl": "https://www.kogan.com.au"
       }
     ]
   },
@@ -895,11 +842,11 @@
     ]
   },
   {
-    "id": "card-AU100075782",
-    "title": "The Card Network Pamper Gift Card - Digital",
-    "brand": "The Card Network Pamper - Digital",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-pamper-gift-card-digital-au100075782/AU100075782",
-    "pointsPerDollar": 2,
+    "id": "card-AU100345617",
+    "title": "Sony Playstation Digital Gift Card",
+    "brand": "Sony Playstation",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/sony-playstation-digital-gift-card-au100345617/AU100345617",
+    "pointsPerDollar": 3,
     "isMultiStore": false,
     "category": "Unknown",
     "denominationRange": "",
@@ -910,14 +857,40 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-thecardnetworkpamper.com.au",
-        "name": "The Card Network Pamper - Digital",
+        "id": "ret-playstation.com",
+        "name": "Sony Playstation",
         "domains": [
-          "thecardnetworkpamper.com.au",
-          "thecardnetworkpamper.com"
+          "playstation.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkpamper.com.au"
+        "primaryUrl": "https://www.playstation.com"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100435637",
+    "title": "BWS Digital eGift Card",
+    "brand": "BWS Digital eGift Card",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/bws-digital-egift-card-au100435637/AU100435637",
+    "pointsPerDollar": 1,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-bws.com.au",
+        "name": "BWS Digital eGift Card",
+        "domains": [
+          "bws.com.au",
+          "bws.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.bws.com.au"
       }
     ]
   },
@@ -949,60 +922,6 @@
     ]
   },
   {
-    "id": "card-AU100128690",
-    "title": "The Card Network Dad Gift Card - Digital",
-    "brand": "The Card Network Dad - Digital",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-dad-gift-card-digital-au100128690/AU100128690",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkdad.com.au",
-        "name": "The Card Network Dad - Digital",
-        "domains": [
-          "thecardnetworkdad.com.au",
-          "thecardnetworkdad.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkdad.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100039453",
-    "title": "Super Gift Card Digital Gift Card",
-    "brand": "Super",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/super-gift-card-digital-gift-card-au100039453/AU100039453",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Home & Hardware",
-    "denominationRange": "$20 – $1,000",
-    "redemptionType": "Online & In-store",
-    "cardColor": "#b91c1c",
-    "textColor": "#ffffff",
-    "description": "Automotive parts, tools, car care, oils, batteries, and roof racks.",
-    "tips": "Use online at supercheapauto.com.au with home delivery or 1-hour click & collect.",
-    "supportedRetailers": [
-      {
-        "id": "ret-supercheap-direct",
-        "name": "Supercheap Auto",
-        "domains": [
-          "supercheapauto.com.au",
-          "www.supercheapauto.com.au"
-        ],
-        "category": "Home & Hardware",
-        "primaryUrl": "https://www.supercheapauto.com.au"
-      }
-    ]
-  },
-  {
     "id": "card-AU100075772",
     "title": "The Card Network Shop Gift Card - Digital",
     "brand": "The Card Network Shop - Digital",
@@ -1030,11 +949,11 @@
     ]
   },
   {
-    "id": "card-AU100526880",
-    "title": "Peter Alexander Digital Gift Card",
-    "brand": "Peter Alexander",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/peter-alexander-digital-gift-card-au100526880/AU100526880",
-    "pointsPerDollar": 3,
+    "id": "card-AU100075782",
+    "title": "The Card Network Pamper Gift Card - Digital",
+    "brand": "The Card Network Pamper - Digital",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-pamper-gift-card-digital-au100075782/AU100075782",
+    "pointsPerDollar": 2,
     "isMultiStore": false,
     "category": "Unknown",
     "denominationRange": "",
@@ -1045,23 +964,50 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-peteralexander.com.au",
-        "name": "Peter Alexander",
+        "id": "ret-thecardnetworkpamper.com.au",
+        "name": "The Card Network Pamper - Digital",
         "domains": [
-          "peteralexander.com.au",
-          "peteralexander.com"
+          "thecardnetworkpamper.com.au",
+          "thecardnetworkpamper.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.peteralexander.com.au"
+        "primaryUrl": "https://www.thecardnetworkpamper.com.au"
       }
     ]
   },
   {
-    "id": "card-AU100128976",
-    "title": "Supercheap Auto Digital Gift Card",
-    "brand": "Supercheap Auto",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/supercheap-auto-digital-gift-card-au100128976/AU100128976",
-    "pointsPerDollar": 3,
+    "id": "card-AU100039453",
+    "title": "Super Gift Card Digital Gift Card",
+    "brand": "Super",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/super-gift-card-digital-gift-card-au100039453/AU100039453",
+    "pointsPerDollar": 4,
+    "isMultiStore": false,
+    "category": "Home & Hardware",
+    "denominationRange": "$20 – $1,000",
+    "redemptionType": "Online & In-store",
+    "cardColor": "#b91c1c",
+    "textColor": "#ffffff",
+    "description": "Automotive parts, tools, car care, oils, batteries, and roof racks.",
+    "tips": "Use online at supercheapauto.com.au with home delivery or 1-hour click & collect.",
+    "supportedRetailers": [
+      {
+        "id": "ret-supercheap-direct",
+        "name": "Supercheap Auto",
+        "domains": [
+          "supercheapauto.com.au",
+          "www.supercheapauto.com.au"
+        ],
+        "category": "Home & Hardware",
+        "primaryUrl": "https://www.supercheapauto.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100128690",
+    "title": "The Card Network Dad Gift Card - Digital",
+    "brand": "The Card Network Dad - Digital",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-dad-gift-card-digital-au100128690/AU100128690",
+    "pointsPerDollar": 2,
     "isMultiStore": false,
     "category": "Unknown",
     "denominationRange": "",
@@ -1072,14 +1018,14 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-supercheapauto.com.au",
-        "name": "Supercheap Auto",
+        "id": "ret-thecardnetworkdad.com.au",
+        "name": "The Card Network Dad - Digital",
         "domains": [
-          "supercheapauto.com.au",
-          "supercheapauto.com"
+          "thecardnetworkdad.com.au",
+          "thecardnetworkdad.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.supercheapauto.com.au"
+        "primaryUrl": "https://www.thecardnetworkdad.com.au"
       }
     ]
   },
@@ -1088,7 +1034,7 @@
     "title": "T2 Digital Gift Card",
     "brand": "T2",
     "marketplaceUrl": "https://marketplace.qantas.com/au/p/t-2-digital-gift-card-au100567537/AU100567537",
-    "pointsPerDollar": 3,
+    "pointsPerDollar": 5,
     "isMultiStore": false,
     "category": "Unknown",
     "denominationRange": "",
@@ -1138,64 +1084,10 @@
     ]
   },
   {
-    "id": "card-AU100075804",
-    "title": "The Card Network GIFT Gift Card - Physical",
-    "brand": "The Card Network GIFT - Physical",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-gift-gift-card-physical-au100075804/AU100075804",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkgiftphysical.com.au",
-        "name": "The Card Network GIFT - Physical",
-        "domains": [
-          "thecardnetworkgiftphysical.com.au",
-          "thecardnetworkgiftphysical.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkgiftphysical.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100224963",
-    "title": "The Card Network The Good Food Gift Card - Digital",
-    "brand": "The Card Network The Good Food - Digital",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-the-good-food-gift-card-digital-au100224963/AU100224963",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkthegoodfood.com.au",
-        "name": "The Card Network The Good Food - Digital",
-        "domains": [
-          "thecardnetworkthegoodfood.com.au",
-          "thecardnetworkthegoodfood.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkthegoodfood.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100126233",
-    "title": "Country Road Digital Gift Card",
-    "brand": "Country Road",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/country-road-digital-gift-card-au100126233/AU100126233",
+    "id": "card-AU100128976",
+    "title": "Supercheap Auto Digital Gift Card",
+    "brand": "Supercheap Auto",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/supercheap-auto-digital-gift-card-au100128976/AU100128976",
     "pointsPerDollar": 3,
     "isMultiStore": false,
     "category": "Unknown",
@@ -1207,14 +1099,41 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-countryroad.com.au",
-        "name": "Country Road",
+        "id": "ret-supercheapauto.com.au",
+        "name": "Supercheap Auto",
         "domains": [
-          "countryroad.com.au",
-          "countryroad.com"
+          "supercheapauto.com.au",
+          "supercheapauto.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.countryroad.com.au"
+        "primaryUrl": "https://www.supercheapauto.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100526880",
+    "title": "Peter Alexander Digital Gift Card",
+    "brand": "Peter Alexander",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/peter-alexander-digital-gift-card-au100526880/AU100526880",
+    "pointsPerDollar": 4,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-peteralexander.com.au",
+        "name": "Peter Alexander",
+        "domains": [
+          "peteralexander.com.au",
+          "peteralexander.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.peteralexander.com.au"
       }
     ]
   },
@@ -1246,10 +1165,10 @@
     ]
   },
   {
-    "id": "card-AU100075794",
-    "title": "The Card Network Kids Gift Card - Physical",
-    "brand": "The Card Network Kids - Physical",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-kids-gift-card-physical-au100075794/AU100075794",
+    "id": "card-AU100075804",
+    "title": "The Card Network GIFT Gift Card - Physical",
+    "brand": "The Card Network GIFT - Physical",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-gift-gift-card-physical-au100075804/AU100075804",
     "pointsPerDollar": 2,
     "isMultiStore": false,
     "category": "Unknown",
@@ -1261,14 +1180,41 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-thecardnetworkkidsphysical.com.au",
-        "name": "The Card Network Kids - Physical",
+        "id": "ret-thecardnetworkgiftphysical.com.au",
+        "name": "The Card Network GIFT - Physical",
         "domains": [
-          "thecardnetworkkidsphysical.com.au",
-          "thecardnetworkkidsphysical.com"
+          "thecardnetworkgiftphysical.com.au",
+          "thecardnetworkgiftphysical.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkkidsphysical.com.au"
+        "primaryUrl": "https://www.thecardnetworkgiftphysical.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100126233",
+    "title": "Country Road Digital Gift Card",
+    "brand": "Country Road",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/country-road-digital-gift-card-au100126233/AU100126233",
+    "pointsPerDollar": 3,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-countryroad.com.au",
+        "name": "Country Road",
+        "domains": [
+          "countryroad.com.au",
+          "countryroad.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.countryroad.com.au"
       }
     ]
   },
@@ -1300,6 +1246,33 @@
     ]
   },
   {
+    "id": "card-AU100075794",
+    "title": "The Card Network Kids Gift Card - Physical",
+    "brand": "The Card Network Kids - Physical",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-kids-gift-card-physical-au100075794/AU100075794",
+    "pointsPerDollar": 2,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-thecardnetworkkidsphysical.com.au",
+        "name": "The Card Network Kids - Physical",
+        "domains": [
+          "thecardnetworkkidsphysical.com.au",
+          "thecardnetworkkidsphysical.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.thecardnetworkkidsphysical.com.au"
+      }
+    ]
+  },
+  {
     "id": "card-AU100075775",
     "title": "The Card Network Kids Gift Card - Digital",
     "brand": "The Card Network Kids - Digital",
@@ -1323,60 +1296,6 @@
         ],
         "category": "Unknown",
         "primaryUrl": "https://www.thecardnetworkkids.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100127074",
-    "title": "The Card Network Him Gift Card - Physical",
-    "brand": "The Card Network Him - Physical",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-him-gift-card-physical-au100127074/AU100127074",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkhimphysical.com.au",
-        "name": "The Card Network Him - Physical",
-        "domains": [
-          "thecardnetworkhimphysical.com.au",
-          "thecardnetworkhimphysical.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkhimphysical.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100075802",
-    "title": "The Card Network Teen Gift Card - Physical",
-    "brand": "The Card Network Teen - Physical",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-teen-gift-card-physical-au100075802/AU100075802",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-thecardnetworkteenphysical.com.au",
-        "name": "The Card Network Teen - Physical",
-        "domains": [
-          "thecardnetworkteenphysical.com.au",
-          "thecardnetworkteenphysical.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkteenphysical.com.au"
       }
     ]
   },
@@ -1408,10 +1327,10 @@
     ]
   },
   {
-    "id": "card-AU100075797",
-    "title": "The Card Network Home Gift Card - Physical",
-    "brand": "The Card Network Home - Physical",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-home-gift-card-physical-au100075797/AU100075797",
+    "id": "card-AU100075802",
+    "title": "The Card Network Teen Gift Card - Physical",
+    "brand": "The Card Network Teen - Physical",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-teen-gift-card-physical-au100075802/AU100075802",
     "pointsPerDollar": 2,
     "isMultiStore": false,
     "category": "Unknown",
@@ -1423,14 +1342,41 @@
     "tips": "",
     "supportedRetailers": [
       {
-        "id": "ret-thecardnetworkhomephysical.com.au",
-        "name": "The Card Network Home - Physical",
+        "id": "ret-thecardnetworkteenphysical.com.au",
+        "name": "The Card Network Teen - Physical",
         "domains": [
-          "thecardnetworkhomephysical.com.au",
-          "thecardnetworkhomephysical.com"
+          "thecardnetworkteenphysical.com.au",
+          "thecardnetworkteenphysical.com"
         ],
         "category": "Unknown",
-        "primaryUrl": "https://www.thecardnetworkhomephysical.com.au"
+        "primaryUrl": "https://www.thecardnetworkteenphysical.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100127074",
+    "title": "The Card Network Him Gift Card - Physical",
+    "brand": "The Card Network Him - Physical",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-him-gift-card-physical-au100127074/AU100127074",
+    "pointsPerDollar": 2,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-thecardnetworkhimphysical.com.au",
+        "name": "The Card Network Him - Physical",
+        "domains": [
+          "thecardnetworkhimphysical.com.au",
+          "thecardnetworkhimphysical.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.thecardnetworkhimphysical.com.au"
       }
     ]
   },
@@ -1462,6 +1408,33 @@
     ]
   },
   {
+    "id": "card-AU100126618",
+    "title": "Kathmandu Digital Gift Card",
+    "brand": "Kathmandu",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/kathmandu-digital-gift-card-au100126618/AU100126618",
+    "pointsPerDollar": 3,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-kathmandu.com.au",
+        "name": "Kathmandu",
+        "domains": [
+          "kathmandu.com.au",
+          "kathmandu.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.kathmandu.com.au"
+      }
+    ]
+  },
+  {
     "id": "card-AU100545849",
     "title": "Temple & Webster Digital Gift Card",
     "brand": "Temple & Webster",
@@ -1485,6 +1458,33 @@
         ],
         "category": "Unknown",
         "primaryUrl": "https://www.templewebster.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100075797",
+    "title": "The Card Network Home Gift Card - Physical",
+    "brand": "The Card Network Home - Physical",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-home-gift-card-physical-au100075797/AU100075797",
+    "pointsPerDollar": 2,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-thecardnetworkhomephysical.com.au",
+        "name": "The Card Network Home - Physical",
+        "domains": [
+          "thecardnetworkhomephysical.com.au",
+          "thecardnetworkhomephysical.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.thecardnetworkhomephysical.com.au"
       }
     ]
   },
@@ -1516,33 +1516,6 @@
     ]
   },
   {
-    "id": "card-AU100126618",
-    "title": "Kathmandu Digital Gift Card",
-    "brand": "Kathmandu",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/kathmandu-digital-gift-card-au100126618/AU100126618",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-kathmandu.com.au",
-        "name": "Kathmandu",
-        "domains": [
-          "kathmandu.com.au",
-          "kathmandu.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.kathmandu.com.au"
-      }
-    ]
-  },
-  {
     "id": "card-AU100545850",
     "title": "Total Tools Digital Gift Card",
     "brand": "Total Tools",
@@ -1570,33 +1543,6 @@
     ]
   },
   {
-    "id": "card-AU100475450",
-    "title": "Xbox Game Pass Ultimate Digital Gift Card",
-    "brand": "Xbox Game Pass Ultimate",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/xbox-game-pass-ultimate-digital-gift-card-au100475450/AU100475450",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-xboxgamepassultimate.com.au",
-        "name": "Xbox Game Pass Ultimate",
-        "domains": [
-          "xboxgamepassultimate.com.au",
-          "xboxgamepassultimate.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.xboxgamepassultimate.com.au"
-      }
-    ]
-  },
-  {
     "id": "card-AU100126201",
     "title": "Amart Furniture Digital Gift Card",
     "brand": "Amart Furniture",
@@ -1620,33 +1566,6 @@
         ],
         "category": "Unknown",
         "primaryUrl": "https://www.amartfurniture.com.au"
-      }
-    ]
-  },
-  {
-    "id": "card-AU100126209",
-    "title": "Cotton On Digital Gift Card",
-    "brand": "Cotton On",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/cotton-on-digital-gift-card-au100126209/AU100126209",
-    "pointsPerDollar": 3,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": [
-      {
-        "id": "ret-cottonon.com.au",
-        "name": "Cotton On",
-        "domains": [
-          "cottonon.com.au",
-          "cottonon.com"
-        ],
-        "category": "Unknown",
-        "primaryUrl": "https://www.cottonon.com.au"
       }
     ]
   },
@@ -1705,6 +1624,60 @@
     ]
   },
   {
+    "id": "card-AU100475450",
+    "title": "Xbox Game Pass Ultimate Digital Gift Card",
+    "brand": "Xbox Game Pass Ultimate",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/xbox-game-pass-ultimate-digital-gift-card-au100475450/AU100475450",
+    "pointsPerDollar": 3,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-xboxgamepassultimate.com.au",
+        "name": "Xbox Game Pass Ultimate",
+        "domains": [
+          "xboxgamepassultimate.com.au",
+          "xboxgamepassultimate.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.xboxgamepassultimate.com.au"
+      }
+    ]
+  },
+  {
+    "id": "card-AU100126209",
+    "title": "Cotton On Digital Gift Card",
+    "brand": "Cotton On",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/cotton-on-digital-gift-card-au100126209/AU100126209",
+    "pointsPerDollar": 5,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": [
+      {
+        "id": "ret-cottonon.com.au",
+        "name": "Cotton On",
+        "domains": [
+          "cottonon.com.au",
+          "cottonon.com"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.cottonon.com.au"
+      }
+    ]
+  },
+  {
     "id": "card-AU100075800",
     "title": "The Card Network The Pub and Bar Gift Card - Physical",
     "brand": "The Card Network The Pub and Bar - Physical",
@@ -1732,6 +1705,22 @@
     ]
   },
   {
+    "id": "card-AU100126210",
+    "title": "Lorna Jane Digital Gift Card",
+    "brand": "Lorna Jane Digital Gift Card",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/lorna-jane-digital-gift-card-au100126210/AU100126210",
+    "pointsPerDollar": 8,
+    "isMultiStore": false,
+    "category": "Unknown",
+    "denominationRange": "",
+    "redemptionType": "",
+    "cardColor": "#ffffff",
+    "textColor": "#000000",
+    "description": "",
+    "tips": "",
+    "supportedRetailers": []
+  },
+  {
     "id": "card-AU100126620",
     "title": "Kobo Digital Gift Card",
     "brand": "Kobo Digital Gift Card",
@@ -1748,26 +1737,10 @@
     "supportedRetailers": []
   },
   {
-    "id": "card-AU100075781",
-    "title": "The Card Network Pub and Bar Gift Card - Digital",
-    "brand": "The Card Network Pub and Bar Gift Card - Digital",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/the-card-network-pub-and-bar-gift-card-digital-au100075781/AU100075781",
-    "pointsPerDollar": 2,
-    "isMultiStore": false,
-    "category": "Unknown",
-    "denominationRange": "",
-    "redemptionType": "",
-    "cardColor": "#ffffff",
-    "textColor": "#000000",
-    "description": "",
-    "tips": "",
-    "supportedRetailers": []
-  },
-  {
-    "id": "card-AU100126210",
-    "title": "Lorna Jane Digital Gift Card",
-    "brand": "Lorna Jane Digital Gift Card",
-    "marketplaceUrl": "https://marketplace.qantas.com/au/p/lorna-jane-digital-gift-card-au100126210/AU100126210",
+    "id": "card-AU100128975",
+    "title": "Macpac Digital Gift Card",
+    "brand": "Macpac",
+    "marketplaceUrl": "https://marketplace.qantas.com/au/p/macpac-digital-gift-card-au100128975/AU100128975",
     "pointsPerDollar": 3,
     "isMultiStore": false,
     "category": "Unknown",
@@ -1777,6 +1750,16 @@
     "textColor": "#000000",
     "description": "",
     "tips": "",
-    "supportedRetailers": []
+    "supportedRetailers": [
+      {
+        "id": "ret-macpac.com.au",
+        "name": "Macpac",
+        "domains": [
+          "macpac.com.au"
+        ],
+        "category": "Unknown",
+        "primaryUrl": "https://www.macpac.com.au"
+      }
+    ]
   }
 ]
